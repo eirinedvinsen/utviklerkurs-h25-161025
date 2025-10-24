@@ -1,14 +1,16 @@
-function beregn (){
-    let halvpart = numberIn /2;
-    let dobbelt = numberIn * 2;
-    let trippel = numberIn * 3;
-    let kvadrat = numberIn * numberIn;
+document.getElementById("beregn").addEventListener("click", beregn);
 
-    let numberOut = `Tallet er $(numberIn),
-    Halvparten er $(halvpart),
-    dobbelt er $(dobbelt),
-    trippel er $(trippel),
-    kvadratet er $kvadrat`;
+function beregn(){
+    let numberIn = document.getElementById("numberIn").value;
+
+    let halvpart = numberIn / 2;
+    let dobbelt = numberIn * 2; 
+    let trippel = numberIn*3;
+    let kvadrat = numberIn*numberIn;
+
+    let numberOut = `Tallet er ${numberIn}.
+    Halvparten er ${halvpart}, dobbelt er ${dobbelt}, og kvadratet er ${kvadrat}`
 
     document.getElementById("numberOut").innerHTML = numberOut;
 };
+
